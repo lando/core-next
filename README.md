@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived. Lando 4 development continues in [lando/v4-preview](https://github.com/lando/v4-preview), where alpha and beta releases ship before Lando 4 merges into [lando/core](https://github.com/lando/core).
+
 # Lando Core: _THE NEXT GENERATION_
 
 This contains the code for VERSION 4 of the Lando runtime/core/libraries. Currently a work in progress but until we have an official announcement and roadmap you can read more [here](https://github.com/lando/lando/issues/3388#issuecomment-1250316380).
